@@ -2,6 +2,8 @@
 
 An Inventory Management System is a software application designed to efficiently track, manage, and organize stock levels, orders, sales, and deliveries. This project helps businesses maintain optimal inventory levels, reduce manual errors, and improve overall operational efficiency.
 
+
+
 🚀 Features
 🔍 Real-time Inventory Tracking – Monitor stock levels instantly
 ➕ Add / Update / Delete Products – Manage product details بسهولة
