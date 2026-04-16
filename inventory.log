@@ -1,0 +1,482 @@
+2026-02-25 20:52:36,000 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 20:52:36,011 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 20:52:36,013 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 20:52:36,067 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 20:52:36,075 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 20:54:34,943 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\products.py', reloading
+2026-02-25 20:54:35,259 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\products.py', reloading
+2026-02-25 20:54:35,450 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\products.py', reloading
+2026-02-25 20:54:36,508 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 20:54:36,508 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 20:54:36,508 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 20:54:36,520 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 20:54:36,520 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 20:55:35,220 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\stock.py', reloading
+2026-02-25 20:55:35,239 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\stock.py', reloading
+2026-02-25 20:55:35,518 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\stock.py', reloading
+2026-02-25 21:00:51,665 - models - INFO - Application started successfully
+2026-02-25 21:00:51,710 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:00:51,711 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:00:51,715 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:00:52,626 - models - INFO - Application started successfully
+2026-02-25 21:00:52,640 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:00:52,656 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:03:08,205 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:03:08] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-02-25 21:03:08,597 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:03:08] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-02-25 21:03:08,602 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:03:08] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-02-25 21:03:08,644 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:03:08] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-02-25 21:03:08,665 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:03:08] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-02-25 21:04:38,532 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\app.py', reloading
+2026-02-25 21:04:38,637 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:04:39,845 - models - INFO - Default users created
+2026-02-25 21:04:39,845 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:04:39,863 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:04:39,868 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:04:45,699 - models - INFO - Default users created
+2026-02-25 21:04:45,700 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:04:45,737 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:04:45,737 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:04:45,740 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:04:46,879 - models - INFO - Default users created
+2026-02-25 21:04:46,879 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:04:46,888 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:04:46,894 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:15:20,011 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:15:20] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-02-25 21:15:20,329 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:15:20] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-02-25 21:15:20,329 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:15:20] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:15:20,355 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:15:20] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-02-25 21:15:20,370 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:15:20] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-02-25 21:17:07,841 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\dashboard.py', reloading
+2026-02-25 21:17:07,983 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\dashboard.py', reloading
+2026-02-25 21:17:08,102 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:17:08,149 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:17:09,427 - models - INFO - Default users created
+2026-02-25 21:17:09,428 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:17:09,456 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:17:09,464 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:17:52,562 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\routes\\reports.py', reloading
+2026-02-25 21:17:52,681 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:17:53,667 - models - INFO - Default users created
+2026-02-25 21:17:53,668 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:17:53,679 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:17:53,682 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:18:43,818 - models - INFO - Default users created
+2026-02-25 21:18:43,823 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:18:43,877 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:18:43,877 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:18:43,892 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:18:44,978 - models - INFO - Default users created
+2026-02-25 21:18:44,981 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:18:44,996 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:18:45,003 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:20:08,391 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:08] "GET / HTTP/1.1" 200 -
+2026-02-25 21:20:08,896 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:08] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:20:08,903 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:08] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:20:08,906 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:20:28,662 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:28] "GET / HTTP/1.1" 200 -
+2026-02-25 21:20:28,676 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:20:28,691 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:28] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:20:28,692 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:28] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:20:30,669 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:30] "GET / HTTP/1.1" 200 -
+2026-02-25 21:20:30,676 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:20:30,676 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:20:30,693 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:20:30] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:21:47,300 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\app.py', reloading
+2026-02-25 21:21:47,429 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:21:47,568 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\app.py', reloading
+2026-02-25 21:21:47,694 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:21:48,419 - models - INFO - Default users created
+2026-02-25 21:21:48,430 - models - INFO - Created 19 sample products
+2026-02-25 21:21:48,430 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:21:48,448 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:21:48,453 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:21:58,188 - models - INFO - Default users created
+2026-02-25 21:21:58,201 - models - INFO - Created 19 sample products
+2026-02-25 21:21:58,202 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:21:58,234 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:21:58,234 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:21:58,236 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:21:59,433 - models - INFO - Default users created
+2026-02-25 21:21:59,444 - models - INFO - Created 19 sample products
+2026-02-25 21:21:59,444 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:21:59,453 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:21:59,458 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:22:35,288 - models - INFO - Default users created
+2026-02-25 21:22:35,321 - models - INFO - Created 19 sample products
+2026-02-25 21:22:35,322 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:22:35,351 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:22:35,352 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:22:35,354 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:22:36,702 - models - INFO - Default users created
+2026-02-25 21:22:36,716 - models - INFO - Created 19 sample products
+2026-02-25 21:22:36,717 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:22:36,731 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:22:36,739 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:22:42,372 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:42] "GET / HTTP/1.1" 200 -
+2026-02-25 21:22:42,854 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:42] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:22:42,854 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:42] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:22:42,871 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:22:47,097 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:47] "GET / HTTP/1.1" 200 -
+2026-02-25 21:22:47,111 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:22:47,121 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:22:47,124 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:22:47] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:25:56,799 - models - INFO - Default users created
+2026-02-25 21:25:56,811 - models - INFO - Created 19 sample products
+2026-02-25 21:25:56,811 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:25:56,861 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:25:56,861 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:25:56,863 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:25:58,070 - models - INFO - Default users created
+2026-02-25 21:25:58,082 - models - INFO - Created 19 sample products
+2026-02-25 21:25:58,082 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:25:58,099 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:25:58,106 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:27:52,738 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:27:52] "GET / HTTP/1.1" 200 -
+2026-02-25 21:27:52,777 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:27:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:27:52,785 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:27:52] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:27:52,787 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:27:52] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:04,103 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:04] "GET / HTTP/1.1" 200 -
+2026-02-25 21:28:04,120 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:04,126 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:04] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:04,133 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:04] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:35,119 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "GET / HTTP/1.1" 200 -
+2026-02-25 21:28:35,138 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:35,145 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:35,156 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:35,943 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "GET /history HTTP/1.1" 200 -
+2026-02-25 21:28:35,956 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:35,957 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:35] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:43,352 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:43] "GET / HTTP/1.1" 200 -
+2026-02-25 21:28:43,373 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:43,377 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:43] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:43,385 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:43] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:51,334 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:51] "GET /history HTTP/1.1" 200 -
+2026-02-25 21:28:51,350 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:51,366 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:51] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:52,987 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:52] "GET /history?product_id=&action_type=&date_from=&date_to= HTTP/1.1" 200 -
+2026-02-25 21:28:53,003 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:53,021 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:28:57,693 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:57] "GET /history?product_id=&action_type=increase&date_from=&date_to= HTTP/1.1" 200 -
+2026-02-25 21:28:57,706 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:28:57,710 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:28:57] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:30:37,660 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:30:37] "GET / HTTP/1.1" 200 -
+2026-02-25 21:30:37,677 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:30:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:30:37,683 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:30:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:30:37,690 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:30:37] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:37:40,480 - models - INFO - Default users created
+2026-02-25 21:37:40,505 - models - INFO - Created 19 sample products
+2026-02-25 21:37:40,508 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:37:40,895 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-25 21:37:40,895 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-25 21:37:40,910 - werkzeug - INFO -  * Restarting with stat
+2026-02-25 21:37:44,314 - models - INFO - Default users created
+2026-02-25 21:37:44,338 - models - INFO - Created 19 sample products
+2026-02-25 21:37:44,339 - models - INFO - Application started successfully with fresh database
+2026-02-25 21:37:44,371 - werkzeug - WARNING -  * Debugger is active!
+2026-02-25 21:37:44,384 - werkzeug - INFO -  * Debugger PIN: 400-797-482
+2026-02-25 21:40:29,653 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:29] "GET / HTTP/1.1" 200 -
+2026-02-25 21:40:29,733 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:40:29,769 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:29] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:29,769 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:29] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:36,038 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:36] "GET /history HTTP/1.1" 200 -
+2026-02-25 21:40:36,062 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:40:36,077 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:36] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:37,571 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:37] "GET / HTTP/1.1" 200 -
+2026-02-25 21:40:37,608 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:40:37,626 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:37,634 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:37] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:38,380 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:38] "GET / HTTP/1.1" 200 -
+2026-02-25 21:40:38,409 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:40:38,435 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:38,435 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:38] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:55,202 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:55] "GET / HTTP/1.1" 200 -
+2026-02-25 21:40:55,235 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:40:55,250 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:55] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:40:55,254 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:40:55] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-25 21:41:01,237 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:41:01] "GET / HTTP/1.1" 200 -
+2026-02-25 21:41:01,270 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:41:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-25 21:41:01,279 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:41:01] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-25 21:41:01,288 - werkzeug - INFO - 127.0.0.1 - - [25/Feb/2026 21:41:01] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:23:44,699 - models - INFO - Default users created
+2026-02-26 18:23:44,713 - models - INFO - Created 19 sample products
+2026-02-26 18:23:44,713 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:23:45,021 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-26 18:23:45,022 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-26 18:23:45,032 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:23:46,159 - models - INFO - Default users created
+2026-02-26 18:23:46,173 - models - INFO - Created 19 sample products
+2026-02-26 18:23:46,173 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:23:46,201 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 18:23:46,241 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 18:24:33,368 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:33] "GET / HTTP/1.1" 200 -
+2026-02-26 18:24:33,987 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:33] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-02-26 18:24:33,994 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:33] "GET /static/js/charts.js HTTP/1.1" 200 -
+2026-02-26 18:24:34,020 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:34] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-02-26 18:24:34,337 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-26 18:24:36,797 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:36] "GET / HTTP/1.1" 200 -
+2026-02-26 18:24:36,895 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:24:36,903 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:36] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:24:36,919 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:24:36] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:26:00,031 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:26:00] "GET /history HTTP/1.1" 200 -
+2026-02-26 18:26:00,070 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:26:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:26:00,079 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:26:00] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:30:14,735 - models - INFO - Default users created
+2026-02-26 18:30:14,759 - models - INFO - Created 19 sample products
+2026-02-26 18:30:14,761 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:30:14,859 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-26 18:30:14,859 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-26 18:30:14,872 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:30:16,330 - models - INFO - Default users created
+2026-02-26 18:30:16,343 - models - INFO - Created 19 sample products
+2026-02-26 18:30:16,343 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:30:16,361 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 18:30:16,367 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 18:37:09,406 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:09] "GET /history HTTP/1.1" 200 -
+2026-02-26 18:37:09,505 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:37:09,509 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:09] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:37:11,905 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:11] "GET / HTTP/1.1" 200 -
+2026-02-26 18:37:11,940 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:37:11,947 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:11] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:37:11,951 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:11] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:37:21,735 - models - INFO - Stock STOCK_IN for product 'Laptop Pro 15': 10 units by admin
+2026-02-26 18:37:21,740 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:21] "[32mPOST /adjust HTTP/1.1[0m" 302 -
+2026-02-26 18:37:21,822 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:21] "GET / HTTP/1.1" 200 -
+2026-02-26 18:37:21,880 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:37:21,884 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:21] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:37:21,884 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:21] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:37:28,141 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:28] "[35m[1mGET /history HTTP/1.1[0m" 500 -
+2026-02-26 18:37:28,233 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:28] "GET /history?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-02-26 18:37:28,301 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:28] "GET /history?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-02-26 18:37:28,367 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:28] "GET /history?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-02-26 18:37:28,384 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:37:28] "[36mGET /history?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-02-26 18:43:06,979 - models - INFO - Default users created
+2026-02-26 18:43:06,996 - models - INFO - Created 19 sample products
+2026-02-26 18:43:06,996 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:43:44,030 - models - INFO - Default users created
+2026-02-26 18:43:44,054 - models - INFO - Created 19 sample products
+2026-02-26 18:43:44,055 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:43:44,114 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-26 18:43:44,114 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-26 18:43:44,127 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:43:45,630 - models - INFO - Default users created
+2026-02-26 18:43:45,645 - models - INFO - Created 19 sample products
+2026-02-26 18:43:45,647 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:43:45,664 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 18:43:45,672 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 18:44:24,347 - models - INFO - Default users created
+2026-02-26 18:44:24,359 - models - INFO - Created 19 sample products
+2026-02-26 18:44:24,359 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:44:24,401 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-26 18:44:24,402 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-26 18:44:24,403 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:44:25,768 - models - INFO - Default users created
+2026-02-26 18:44:25,798 - models - INFO - Created 19 sample products
+2026-02-26 18:44:25,811 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:44:25,860 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 18:44:25,877 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 18:44:26,857 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:26] "GET /history HTTP/1.1" 200 -
+2026-02-26 18:44:26,920 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:44:26,927 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:26] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:30,096 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:30] "GET / HTTP/1.1" 200 -
+2026-02-26 18:44:30,131 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:44:30,180 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:30,237 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:30] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:37,319 - models - INFO - Stock STOCK_IN for product 'Laptop Pro 15': 50 units by admin
+2026-02-26 18:44:37,323 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:37] "[32mPOST /adjust HTTP/1.1[0m" 302 -
+2026-02-26 18:44:37,372 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:37] "GET / HTTP/1.1" 200 -
+2026-02-26 18:44:37,404 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:44:37,435 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:37,441 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:37] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:42,182 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:42] "GET /history HTTP/1.1" 200 -
+2026-02-26 18:44:42,223 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:44:42,278 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:42] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:49,582 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:49] "GET / HTTP/1.1" 200 -
+2026-02-26 18:44:49,616 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:44:49,629 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:44:49,638 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:44:49] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:48:08,423 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:48:08] "GET / HTTP/1.1" 200 -
+2026-02-26 18:48:08,459 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:48:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:48:08,482 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:48:08] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:48:08,484 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:48:08] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:48:59,456 - models - INFO - Default users created
+2026-02-26 18:48:59,468 - models - INFO - Created 19 sample products
+2026-02-26 18:48:59,469 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:49:42,223 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:49:42] "GET / HTTP/1.1" 200 -
+2026-02-26 18:49:42,263 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:49:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 18:49:42,274 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:49:42] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 18:49:42,282 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 18:49:42] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 18:53:53,512 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\add_product.py', reloading
+2026-02-26 18:53:53,730 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\add_product.py', reloading
+2026-02-26 18:53:53,802 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:53:53,949 - werkzeug - INFO -  * Detected change in 'D:\\Inventory Management\\Backend\\add_product.py', reloading
+2026-02-26 18:53:53,974 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\add_product.py', reloading
+2026-02-26 18:53:53,995 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:53:54,309 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:53:54,316 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:54:00,247 - models - INFO - Default users created
+2026-02-26 18:54:00,264 - models - INFO - Created 19 sample products
+2026-02-26 18:54:00,265 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:54:00,495 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 18:54:00,518 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 18:54:19,692 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\app.py', reloading
+2026-02-26 18:54:19,768 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 18:54:20,509 - models - INFO - Application started successfully with fresh database
+2026-02-26 18:54:20,520 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 18:54:20,524 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 18:54:36,400 - models - INFO - Application started successfully with fresh database
+2026-02-26 19:21:28,242 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:28] "GET / HTTP/1.1" 200 -
+2026-02-26 19:21:28,692 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:28] "GET /static/js/charts.js HTTP/1.1" 200 -
+2026-02-26 19:21:28,708 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:28] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-02-26 19:21:28,713 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:28] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-02-26 19:21:38,456 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:38] "GET /history HTTP/1.1" 200 -
+2026-02-26 19:21:38,476 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 19:21:38,478 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 19:21:51,174 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:51] "GET / HTTP/1.1" 200 -
+2026-02-26 19:21:51,234 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 19:21:51,240 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:51] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 19:21:51,244 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:21:51] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 19:22:52,314 - models - INFO - Application started successfully with fresh database
+2026-02-26 19:57:10,560 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:10] "GET / HTTP/1.1" 200 -
+2026-02-26 19:57:10,652 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 19:57:10,658 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:10] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 19:57:10,659 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:10] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 19:57:15,440 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:15] "GET / HTTP/1.1" 200 -
+2026-02-26 19:57:15,457 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 19:57:15,457 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:15] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 19:57:15,473 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:15] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 19:57:24,158 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:24] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-26 19:57:24,616 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:24] "[35m[1mGET /login?next=/ HTTP/1.1[0m" 500 -
+2026-02-26 19:57:24,672 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:24] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-02-26 19:57:24,992 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:24] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-02-26 19:57:25,349 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:25] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-02-26 19:57:25,599 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 19:57:25] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-02-26 20:00:01,543 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\app.py', reloading
+2026-02-26 20:00:02,369 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 20:00:03,922 - models - INFO - Application started successfully with fresh database
+2026-02-26 20:00:03,987 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 20:00:03,992 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 20:00:50,415 - werkzeug - INFO -  * Detected change in 'd:\\Inventory Management\\Backend\\app.py', reloading
+2026-02-26 20:00:50,630 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 20:00:51,549 - models - INFO - Application started successfully with fresh database
+2026-02-26 20:00:51,565 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 20:00:51,565 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 20:20:29,892 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:29] "GET /login?next=/ HTTP/1.1" 200 -
+2026-02-26 20:20:30,171 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:30] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-02-26 20:20:30,249 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:30] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-02-26 20:20:31,481 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-26 20:20:42,645 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:42] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-26 20:20:42,976 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:42] "GET / HTTP/1.1" 200 -
+2026-02-26 20:20:43,349 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:20:43,350 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:43] "GET /static/js/charts.js HTTP/1.1" 200 -
+2026-02-26 20:20:43,353 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:43] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:20:55,932 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:55] "GET / HTTP/1.1" 200 -
+2026-02-26 20:20:56,211 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:20:56,312 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:56] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:20:56,322 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:20:56] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:24:03,306 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:24:03] "GET / HTTP/1.1" 200 -
+2026-02-26 20:24:03,356 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:24:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:24:03,517 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:24:03] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:24:03,677 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:24:03] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:30:38,289 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:38] "GET / HTTP/1.1" 200 -
+2026-02-26 20:30:38,307 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:30:38,491 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:30:38,635 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:38] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:30:49,172 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:49] "GET / HTTP/1.1" 200 -
+2026-02-26 20:30:49,373 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:30:49,570 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:30:49,570 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:30:49] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:31:05,022 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:31:05] "GET / HTTP/1.1" 200 -
+2026-02-26 20:31:05,218 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:31:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:31:05,386 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:31:05] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:31:05,391 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:31:05] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:32:06,609 - models - INFO - Application started successfully with fresh database
+2026-02-26 20:32:06,741 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-02-26 20:32:06,743 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-26 20:32:06,745 - werkzeug - INFO -  * Restarting with stat
+2026-02-26 20:32:07,516 - models - INFO - Application started successfully with fresh database
+2026-02-26 20:32:07,530 - werkzeug - WARNING -  * Debugger is active!
+2026-02-26 20:32:07,541 - werkzeug - INFO -  * Debugger PIN: 105-577-673
+2026-02-26 20:32:37,020 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:37] "GET / HTTP/1.1" 200 -
+2026-02-26 20:32:37,205 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:32:37,210 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:32:37,370 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:37] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:32:39,198 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:39] "GET / HTTP/1.1" 200 -
+2026-02-26 20:32:39,485 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:32:39,534 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:39] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:32:39,534 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:39] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-02-26 20:32:45,403 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:45] "GET / HTTP/1.1" 200 -
+2026-02-26 20:32:45,617 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-02-26 20:32:45,654 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:45] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-02-26 20:32:45,750 - werkzeug - INFO - 127.0.0.1 - - [26/Feb/2026 20:32:45] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-03-22 19:26:39,364 - models - INFO - Application started successfully with fresh database
+2026-03-22 19:26:39,810 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-03-22 19:26:39,811 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-22 19:26:39,823 - werkzeug - INFO -  * Restarting with stat
+2026-03-22 19:26:41,036 - models - INFO - Application started successfully with fresh database
+2026-03-22 19:26:41,057 - werkzeug - WARNING -  * Debugger is active!
+2026-03-22 19:26:41,063 - werkzeug - INFO -  * Debugger PIN: 135-927-195
+2026-03-22 19:26:48,479 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:26:48] "GET / HTTP/1.1" 200 -
+2026-03-22 19:26:49,049 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:26:49] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-22 19:26:49,063 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:26:49] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-03-22 19:26:49,270 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:26:49] "GET /static/js/charts.js HTTP/1.1" 200 -
+2026-03-22 19:26:50,113 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:26:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-22 19:27:30,080 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:30] "GET / HTTP/1.1" 200 -
+2026-03-22 19:27:30,365 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-22 19:27:30,497 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-03-22 19:27:30,504 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:30] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-03-22 19:27:39,366 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:39] "GET / HTTP/1.1" 200 -
+2026-03-22 19:27:39,596 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-22 19:27:39,780 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:39] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-03-22 19:27:39,780 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:27:39] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-03-22 19:28:16,339 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-03-22 19:28:16,339 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:16] "[31m[1mPOST /adjust HTTP/1.1[0m" 400 -
+2026-03-22 19:28:36,536 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:36] "GET / HTTP/1.1" 200 -
+2026-03-22 19:28:36,595 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-22 19:28:36,912 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:36] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-03-22 19:28:36,916 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:36] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-03-22 19:28:37,872 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:37] "GET / HTTP/1.1" 200 -
+2026-03-22 19:28:38,111 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-22 19:28:38,130 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-03-22 19:28:38,218 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:38] "[36mGET /static/js/charts.js HTTP/1.1[0m" 304 -
+2026-03-22 19:28:39,684 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:39] "GET /history HTTP/1.1" 200 -
+2026-03-22 19:28:39,767 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-22 19:28:40,052 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 19:28:40] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
