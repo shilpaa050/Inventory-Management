@@ -1,0 +1,218 @@
+{% extends "base.html" %}
+
+{% block title %}Reports - InventoryPro{% endblock %}
+
+{% block breadcrumb %}
+<nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{{ url_for('dashboard.index') }}">Dashboard</a></li>
+        <li class="breadcrumb-item active">Reports</li>
+    </ol>
+</nav>
+{% endblock %}
+
+{% block content %}
+<div class="reports-container fade-in">
+    <!-- Page Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h4 class="mb-1">Reports</h4>
+            <p class="text-muted mb-0">View and download inventory reports</p>
+        </div>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="row g-4 mb-4">
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="report-card">
+                <div class="report-icon">
+                    <i class="fas fa-boxes-stacked"></i>
+                </div>
+                <div class="report-info">
+                    <span class="report-label">Total Products</span>
+                    <span class="report-value">{{ total_products }}</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="report-card">
+                <div class="report-icon">
+                    <i class="fas fa-warehouse"></i>
+                </div>
+                <div class="report-info">
+                    <span class="report-label">Total Units</span>
+                    <span class="report-value">{{ total_quantity }}</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="report-card">
+                <div class="report-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <div class="report-info">
+                    <span class="report-label">Total Value</span>
+                    <span class="report-value">${{ "%.2f"|format(total_value) }}</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="report-card">
+                <div class="report-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="report-info">
+                    <span class="report-label">Weekly Transactions</span>
+                    <span class="report-value">{{ weekly_transactions }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Report Sections -->
+    <div class="row g-4">
+        <!-- Low Stock Report -->
+        <div class="col-12 col-lg-6">
+            <div class="card h-100">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-exclamation-triangle text-warning me-2"></i>Low Stock Items
+                    </h5>
+                    <a href="{{ url_for('reports.download_csv', report_type='low-stock') }}" class="btn btn-sm btn-outline-primary">
+                        <i class="fas fa-download me-1"></i>CSV
+                    </a>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>SKU</th>
+                                    <th>Quantity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for product in low_stock %}
+                                <tr class="table-warning">
+                                    <td>{{ product.name }}</td>
+                                    <td><code>{{ product.sku }}</code></td>
+                                    <td>
+                                        <span class="badge bg-warning text-dark">{{ product.quantity }}</span>
+                                    </td>
+                                </tr>
+                                {% else %}
+                                <tr>
+                                    <td colspan="3" class="text-center py-4 text-muted">
+                                        No low stock items
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Out of Stock Report -->
+        <div class="col-12 col-lg-6">
+            <div class="card h-100">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-box-open text-danger me-2"></i>Out of Stock Items
+                    </h5>
+                    <a href="{{ url_for('reports.download_csv', report_type='out-of-stock') }}" class="btn btn-sm btn-outline-primary">
+                        <i class="fas fa-download me-1"></i>CSV
+                    </a>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>SKU</th>
+                                    <th>Category</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for product in out_of_stock %}
+                                <tr class="table-danger">
+                                    <td>{{ product.name }}</td>
+                                    <td><code>{{ product.sku }}</code></td>
+                                    <td>{{ product.category }}</td>
+                                </tr>
+                                {% else %}
+                                <tr>
+                                    <td colspan="3" class="text-center py-4 text-muted">
+                                        No out of stock items
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category Summary -->
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-chart-pie me-2"></i>Category Summary
+                    </h5>
+                    <a href="{{ url_for('reports.download_csv', report_type='category') }}" class="btn btn-sm btn-outline-primary">
+                        <i class="fas fa-download me-1"></i>CSV
+                    </a>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Category</th>
+                                    <th>Products</th>
+                                    <th>Total Quantity</th>
+                                    <th>Avg Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for cat in category_summary %}
+                                <tr>
+                                    <td>
+                                        <span class="badge bg-secondary">{{ cat.category }}</span>
+                                    </td>
+                                    <td>{{ cat.product_count }}</td>
+                                    <td>{{ cat.total_quantity or 0 }}</td>
+                                    <td>${{ "%.2f"|format(cat.avg_price or 0) }}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Full Inventory Export -->
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-file-export me-2"></i>Export Full Inventory
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-muted">Download the complete inventory report including all products, quantities, and stock status.</p>
+                    <a href="{{ url_for('reports.download_csv', report_type='full-inventory') }}" class="btn btn-primary">
+                        <i class="fas fa-download me-2"></i>Download Full Report (CSV)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
